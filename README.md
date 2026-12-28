@@ -1,5 +1,7 @@
 # ERGİN LAB — Savunma Anatomisi
 
+**Hazırlayan: Ergin Kaplan** · [GitHub @eerrgin](https://github.com/eerrgin) · [Kişisel profil](https://eerrgin.github.io/ergin-kaplan/)
+
 > **Kapsam:** Savunma odaklı siber güvenlik eğitimi. Bu depo istismar kodu, çalışan saldırı örneği, zararlı yazılım, kimlik bilgisi toplama veya yetkisiz erişim talimatı sunmaz.
 
 ERGİN LAB; bireysel kullanıcılar, sosyal medya kullanıcıları, web tasarımcıları, geliştiriciler, sistem yöneticileri ve küçük ekipler için savunma alışkanlıklarını anlatan bir el kitabıdır. Amaç risk işaretlerini tanımak, hesapları ve sistemleri güçlendirmek, bir olay yaşandığında güvenli sırayla hareket etmektir.
